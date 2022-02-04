@@ -1,3 +1,4 @@
-Welcome to the ICT-239 wiki!
+#### Wiki ICT-239
+#### Thomas Grossmann
 
-![image](/img/InfraLAMP.PNG)
+![Infrastructure LAMP](/img/InfraLAMP.PNG)
