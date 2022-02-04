@@ -10,13 +10,13 @@
 ### Installation de Debian :
 iso : debian-11.2.0-amd64-netinst
 
-###### Paramètres
+##### Paramètres
 - Number of processors → 1
 - Memory → 512 MB
 - Network Connection → NAT
 - Disk Size → Maximum disk size (in GB) → 20.0 G
 
-###### Modifications Hardware
+##### Modifications Hardware
 - Enlever → USB Controller
 - Enlever → Sound Card
 - Enlever → Printer
