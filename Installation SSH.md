@@ -23,9 +23,20 @@ Tout d’abord, il faut modifier le fichier avec les sites miroir afin de pouvoi
 * ``adduser --force-badname ApacheAdmin``
 
 ##### Sudo
+Installer le package Sudo
 * ``apt-get install sudo``
+
 Donner les droits sudo à l'utilisateur ApacheAdmin
-* usermod -aG sudo ApacheAdmin
+* ``usermod -aG sudo ApacheAdmin``
+
+Faire en sorte que le mot de passe ne soit pas demandé lors d'une commande sudo
+* Ouvrir le fichier /etc/sudoers
+  * ``visudo``
+* Ajouter la ligne suivante
+  * ``ApacheAdmin   ALL=(ALL) NOPASSWD:ALL``
+* ``CTRL + X`` pour fermer le ficher
+* ``O`` pour sauvegarder avant de fermer
+* ``ENTER`` pour revenir à la ligne de commande
 
 #### Administration de SSH
 
