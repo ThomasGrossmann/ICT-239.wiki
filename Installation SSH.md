@@ -24,7 +24,8 @@ Tout d’abord, il faut modifier le fichier avec les sites miroir afin de pouvoi
 
 ##### Sudo
 * ``apt-get install sudo``
-Ajouter l'utilisateur
+Donner les droits sudo à l'utilisateur ApacheAdmin
+* usermod -aG sudo ApacheAdmin
 
 #### Administration de SSH
 
